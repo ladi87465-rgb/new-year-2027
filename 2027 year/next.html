@@ -1,0 +1,92 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    body{
+        background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQW6UvCZCUtROb69hEZYi1TnN0RZuG8Q8MAOnivdn5i3A&s=10);
+        background-size: cover;  
+        background-position: center; 
+        background-repeat: no-repeat;
+        
+    }
+</style>
+<body>
+    <button style="background-color: rgb(107, 12, 79); border-radius: 100px; margin-left: 500px; margin-top: 150px; height: 100px; width: 300px;"><h1 style="color: rgb(253, 247, 247);">This is for you 🤍</h1></button>
+    <br>
+    
+    <a href="abdullah.html"><span><button style="margin-top: 50px; margin-left: 550px; height: 50px; width: 200px; border-radius: 100px; background-color: rgb(235, 230, 152); font-size: larger;  border: 1px rgb(218, 241, 165);">Click me 😚</button></span></a>
+    
+</body>
+</html> -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        html, body {
+            margin: 0;
+            padding: 0;
+            min-height: 100vh;
+            overflow-x: hidden;
+        }
+
+        body {
+            background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQW6UvCZCUtROb69hEZYi1TnN0RZuG8Q8MAOnivdn5i3A&s=10");
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 24px;
+            padding: 24px 16px;
+        }
+
+        .hero-btn {
+            background-color: rgb(107, 12, 79);
+            color: rgb(253, 247, 247);
+            border: none;
+            border-radius: 100px;
+            width: min(300px, 90vw);
+            min-height: 100px;
+            padding: 16px 24px;
+            font-size: clamp(22px, 6vw, 32px);
+            font-weight: 700;
+            line-height: 1.2;
+            cursor: pointer;
+        }
+
+        .next-link {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            text-decoration: none;
+            width: min(220px, 75vw);
+            min-height: 52px;
+            padding: 10px 20px;
+            border-radius: 100px;
+            background-color: rgb(235, 230, 152);
+            color: rgb(16, 16, 16);
+            font-size: clamp(16px, 4.5vw, 20px);
+            font-weight: 600;
+            border: 1px solid rgb(218, 241, 165);
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <button class="hero-btn" type="button">This is for you 🤍</button>
+    <a class="next-link" href="abdullah.html">Click me 😚</a>
+</body>
+</html>
